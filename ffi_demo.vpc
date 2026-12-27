@@ -1,0 +1,6 @@
+c_include "<math.h>"
+c_flag "-lm"
+
+dist = c_call sqrt(25)
+print("Дистанция до цели (из C math.h):")
+print(dist)
